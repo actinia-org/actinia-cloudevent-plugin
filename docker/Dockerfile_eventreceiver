@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 # python3 + pip3
 # hadolint ignore=DL3018
